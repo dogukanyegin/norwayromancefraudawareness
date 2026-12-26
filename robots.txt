@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://norwayromancefraudawareness.northbytenorwaytec.se/sitemap.xml
